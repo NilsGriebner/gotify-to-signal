@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.6] - 2026-12-11
+### :sparkles: New Features
+- [`472411f`](https://github.com/NilsGriebner/gotify-to-signal/commit/472411fba3a6a45c01315d4b970dfd9fb776028b) - make plugin compatible with server version 3.2.0 *(PR [#9](https://github.com/NilsGriebner/gotify-to-signal/pull/9) by [@NilsGriebner](https://github.com/NilsGriebner))*
+
+
 ## [0.0.5] - 2026-09-22
 ### :sparkles: New Features
 - [`315e6c4`](https://github.com/NilsGriebner/gotify-to-signal/commit/315e6c4e6b8a32450ac693102b4be4d81e571c32) - add compatibility with Gotify server v3.1.1 *(PR [#8](https://github.com/NilsGriebner/gotify-to-signal/pull/8) by [@NilsGriebner](https://github.com/NilsGriebner))*
@@ -33,3 +38,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.0.3]: https://github.com/NilsGriebner/gotify-to-signal/compare/0.0.2...0.0.3
 [0.0.4]: https://github.com/NilsGriebner/gotify-to-signal/compare/0.0.3...0.0.4
 [0.0.5]: https://github.com/NilsGriebner/gotify-to-signal/compare/0.0.4...0.0.5
+[0.0.6]: https://github.com/NilsGriebner/gotify-to-signal/compare/0.0.5...0.0.6
